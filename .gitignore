@@ -1,0 +1,15 @@
+# Credentials — never commit
+credentials.json
+*credentials*.json
+.envrc
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+dist/
+
+# Data files
+data/*.csv

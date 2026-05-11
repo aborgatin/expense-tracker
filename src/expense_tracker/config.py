@@ -14,6 +14,7 @@ SCOPES = [
 ]
 
 SHEET_TRANSACTIONS = "Транзакции"
+SHEET_INCOME = "Доход"
 SHEET_CATEGORIES = "Категории"
 SHEET_WEEKLY = "Еженедельный отчет"
 SHEET_MONTHLY = "Ежемесячный отчет"
