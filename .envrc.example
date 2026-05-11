@@ -1,0 +1,2 @@
+GOOGLE_CREDENTIALS_PATH=~/.config/expense-tracker/credentials.json
+SPREADSHEET_ID=your_spreadsheet_id_here
